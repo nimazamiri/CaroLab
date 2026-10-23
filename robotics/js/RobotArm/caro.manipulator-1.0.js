@@ -16,7 +16,19 @@ class Manipulator {
         [0,      0.000,   0.43307, Math.PI / 2], // link 4
         [0,      0.000,   0.000, -Math.PI / 2],  // link 5
         [0,      0.000,   0.05625,0.000      ]   // link 6
-      ]
+      ],
+
+	  puma02: [
+		// Adjusted for mujoco simulation
+		// [theta, a, d, alpha]
+		[0, 0.0000,  0.6718, -Math.PI / 2], // Base pedestal height & J2 Y-axis
+		[0, 0.4318,  0.15005, 0.0000     ], // Link 2 offset
+		[0, 0.4318, -0.0203,  Math.PI / 2], // Link 3 offset
+		[0, 0.0000,  0.0000,  0.0000     ], // Wrist roll
+		[0, 0.0000,  0.0000,  0.0000     ], // Wrist pitch
+		[0, 0.0563,  0.0000,  0.0000     ]  // Tool flange
+	  ]
+
     };
 	
 	// default model used when callers don't specify one

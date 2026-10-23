@@ -1,6 +1,6 @@
 const Manipulator = require("../caro.manipulator-1.0");
 const arm = new Manipulator();
-const puma = arm.DH_Lib.puma01;
+const puma = arm.DH_Lib.puma02;
 
 const qTarget = [0.2, -0.5, 0.8, 0.3, 0.4, -0.1];
 
